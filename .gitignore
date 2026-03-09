@@ -1,0 +1,6 @@
+*.kubeconfig
+cosign.key
+*.pem
+*.key
+__pycache__/
+.env
